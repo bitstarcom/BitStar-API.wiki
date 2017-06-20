@@ -1,0 +1,13 @@
+1.businessType 业务类型代码
+a.swap-btc-cny  比特币对人民币现货合约
+b.swap-btc-usd  比特币对美元现货合约
+c.swap-eth-cny  以太坊对人民币现货合约
+d.swap-eth-usd  以太坊对美元现货合约
+2.currency数字货币币种代号
+btc 比特币            eth 以太坊
+3.contractCode 合约类型代号
+swap-btc 比特币现货合约  swap-eth 以太坊现货合约
+4.tradeType 交易类型
+1 开多   2开空   3平多   4平空
+5.state 订单状态
+0未成交，1部分成交，2已完成，3部分成交已撤销，4未成交已撤销

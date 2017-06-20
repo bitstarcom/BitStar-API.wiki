@@ -1,9 +1,9 @@
 1.businessType 业务类型代码
 
-a.swap-btc-cny  比特币对人民币现货合约
-b.swap-btc-usd  比特币对美元现货合约
-c.swap-eth-cny  以太坊对人民币现货合约
-d.swap-eth-usd  以太坊对美元现货合约
+a.swap-btc-cny  比特币对人民币现货合约 
+b.swap-btc-usd  比特币对美元现货合约 
+c.swap-eth-cny  以太坊对人民币现货合约 
+d.swap-eth-usd  以太坊对美元现货合约 
 
 2.currency数字货币币种代号
 btc 比特币            eth 以太坊

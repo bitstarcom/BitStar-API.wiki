@@ -1,11 +1,18 @@
-调用方式说明
+
 1.所有URI均以“https://www.bitstar.com/api/v1/”开头
+
 2.返回值格式为Json字符串
+
 3.业务相关参数放入URI中，用户认证参数放入Params中
+
 公开信息获取使用Get模式，不必添加认证参数
+
 个人信息获取和业务操作使用Post模式，需要添加认证参数
+
 4.认证参数包含accessKey参数和signData参数
+
 4、accessKey需要用户到web应用中添加。并获取到对应的SecretKey
+
 5、signData参数生成方式如下
 [signData] = Md5 ( [URI]+’/’+[SecretKey] )
 此处[URI]以“/api/v1/”开头，不包含“https://www.bitstar.com”

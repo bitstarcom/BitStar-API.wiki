@@ -1,6 +1,11 @@
 # REST API
 # 一. 通用部分
-## [调用方式说明](https://github.com/bitstarcom/BitStar-API/wiki/调用方式说明)
-## [通用参数说明](https://github.com/bitstarcom/BitStar-API/wiki/通用参数说明)
-## [通用错误类型说明](https://github.com/bitstarcom/BitStar-API/wiki/通用错误类型说明)
-
+* ## [调用方式说明](https://github.com/bitstarcom/BitStar-API/wiki/调用方式说明)
+* ## [通用参数说明](https://github.com/bitstarcom/BitStar-API/wiki/通用参数说明)
+* ## [通用错误类型说明](https://github.com/bitstarcom/BitStar-API/wiki/通用错误类型说明)
+# 二. 行情部分Market
+* ## [Ticker信息](https://github.com/bitstarcom/BitStar-API/wiki/Ticker信息)
+* ## [深度信息](https://github.com/bitstarcom/BitStar-API/wiki/深度信息)
+* ## [最新成交记录](https://github.com/bitstarcom/BitStar-API/wiki/最新成交记录)
+* ## [K线信息](https://github.com/bitstarcom/BitStar-API/wiki/K线信息)
+* ## [其他公共信息](https://github.com/bitstarcom/BitStar-API/wiki/其他公共信息)

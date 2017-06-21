@@ -1,4 +1,4 @@
-    **URI:**  
+ **URI:**  
         https://www.bitstar.com/api/v1/market/ticker/{businessType} （GET）  
     **参数说明：**  
         businessType见第一节  

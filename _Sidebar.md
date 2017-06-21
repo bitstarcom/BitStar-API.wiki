@@ -9,3 +9,15 @@
 * ## [最新成交记录](https://github.com/bitstarcom/BitStar-API/wiki/最新成交记录)
 * ## [K线信息](https://github.com/bitstarcom/BitStar-API/wiki/K线信息)
 * ## [其他公共信息](https://github.com/bitstarcom/BitStar-API/wiki/其他公共信息)
+# 三. 用户资产部分Fund
+* ## [用户主资产信息](https://github.com/bitstarcom/BitStar-API/wiki/用户主资产信息)
+* ## [用户子账号信息（合约资产）](https://github.com/bitstarcom/BitStar-API/wiki/用户子账号信息（合约资产）)
+* ## [主资产向子账号转入](https://github.com/bitstarcom/BitStar-API/wiki/主资产向子账号转入)
+* ## [子账号向主资产转出](https://github.com/bitstarcom/BitStar-API/wiki/子账号向主资产转出)
+# 四. 下单部分Trade
+* ## [下单](https://github.com/bitstarcom/BitStar-API/wiki/下单)
+* ## [撤销订单](https://github.com/bitstarcom/BitStar-API/wiki/撤销订单)
+* ## [查看单个订单信息](https://github.com/bitstarcom/BitStar-API/wiki/查看单个订单信息)
+* ## [查看委托中订单信息](https://github.com/bitstarcom/BitStar-API/wiki/查看委托中订单信息)
+* ## [查看最近完成订单信息](https://github.com/bitstarcom/BitStar-API/wiki/查看最近完成订单信息)
+* ## [查看持仓信息](https://github.com/bitstarcom/BitStar-API/wiki/查看持仓信息)

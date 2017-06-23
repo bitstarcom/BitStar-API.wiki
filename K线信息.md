@@ -1,7 +1,7 @@
 **URI：**  
     　　https://www.bitstar.com/api/v1/market/kline/{businessType}/{ktype}?size={size} （GET）  
     **参数说明：**  
-    businessType：见第一节    
+    businessType：见第一节（[通用参数说明](https://github.com/bitstarcom/BitStar-API/wiki/通用参数说明)）    
             ktype 表示K线类型   
             　　1min：一分钟K线 ，  
             　　5min：五分钟K线 ，  

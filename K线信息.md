@@ -1,19 +1,19 @@
-**URI：**
-        https://www.bitstar.com/api/v1/market/kline/{businessType}/{ktype}?size={size} （GET）  
+**URI：**  
+    　　https://www.bitstar.com/api/v1/market/kline/{businessType}/{ktype}?size={size} （GET）  
     **参数说明：**  
-        businessType见第一节    
-            ktype 表示K线类型   
-            1min：一分钟K线 ，  
-            5min：五分钟K线 ，  
-            15min：十五分钟K线 ，   
-            30min：三十分钟K线 ，   
-            1hour：一小时K线 ，     
-            2hour：二小时K线 ，     
-            4hour：四小时K线 ，     
-            12hour：十二小时K线 ，      
-            1day：每日K线，     
-            1week：每周K线，        
-            1month：每月K线     
+    businessType见第一节    
+            　　ktype 表示K线类型   
+            　　1min：一分钟K线 ，  
+            　　5min：五分钟K线 ，  
+            　　15min：十五分钟K线 ，   
+            　　30min：三十分钟K线 ，   
+            　　1hour：一小时K线 ，     
+            　　2hour：二小时K线 ，     
+            　　4hour：四小时K线 ，     
+            　　12hour：十二小时K线 ，      
+            　　1day：每日K线，     
+            　　1week：每周K线，        
+            　　1month：每月K线     
         size：需要获取的深度数量，非必填，默认300.      
     
     **返回值格式：**   
